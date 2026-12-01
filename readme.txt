@@ -4,7 +4,7 @@ Tags: calculator, shortcode, web deflection, shim
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 0.2.2
+Stable tag: 0.2.3
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,6 +21,10 @@ LL706 Web Deflection Calculator provides the [web_deflection_calculator] shortco
 3. Add the [web_deflection_calculator] shortcode to a page or post.
 
 == Changelog ==
+
+= 0.2.3 =
+* Added the dial indicator tick reading photo below the existing dial indicator reference.
+* Changed reading entry fields to show and step in four decimal places.
 
 = 0.2.2 =
 * Updated the bundled Plugin Update Checker library from 5.6 to 5.7.
