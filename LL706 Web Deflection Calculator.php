@@ -1,10 +1,8 @@
 <?php
 /**
- * Plugin Name: LL706 Web Deflection Calculator
- * Plugin URI: https://github.com/jcjason12108-alt/Web-Deflection-Calculator/
- * Description: Adds EVO and FDL web deflection shim calculators via shortcode.
- * Version: 0.2.4
- * Author: Jason Cox
+ * Plugin Name: Web Deflection & Shim Calculator
+ * Description: Web deflection and shim calculations for FDL, EVO, and Tier 4 locomotive engines.
+ * Version: 0.2.5
  * Requires at least: 6.0
  * Tested up to: 7.1
  * Requires PHP: 7.4
@@ -43,7 +41,7 @@ if (!empty($ll706_github_token)) {
 
 if (!class_exists('LL706_Web_Deflection_Calculator', false)) {
 final class LL706_Web_Deflection_Calculator {
-    private const VERSION = '0.2.4';
+    private const VERSION = '0.2.5';
 
     public function __construct() {
         add_shortcode('web_deflection_calculator', [$this, 'render_shortcode']);
@@ -469,7 +467,7 @@ JS;
     public function render_shortcode($atts = []): string {
         $atts = shortcode_atts([
             'type' => 'fdl',
-            'title' => 'Web Deflection Calculator',
+            'title' => 'Web Deflection & Shim Calculator',
         ], $atts, 'web_deflection_calculator');
 
         $defaultType = in_array(strtolower($atts['type']), ['fdl', 'evo', 'tier4'], true) ? strtolower($atts['type']) : 'fdl';
@@ -479,7 +477,7 @@ JS;
         <div class="ll706-wd-wrap">
             <span class="ll706-wd-badge">Shim Calculator</span>
             <h2 class="ll706-wd-title"><?php echo esc_html($atts['title']); ?></h2>
-            <p class="ll706-wd-subtitle">A is the zero reference. For the other readings, choose + or -, then enter the decimal amount.</p>
+            <p class="ll706-wd-subtitle">For FDL, EVO, and Tier 4 locomotive engines. A is the zero reference. For the other readings, choose + or -, then enter the decimal amount.</p>
 
             <div class="ll706-wd-tabs" role="group" aria-label="Engine Type">
                 <button type="button" class="ll706-wd-tab<?php echo $defaultType === 'fdl' ? ' is-active' : ''; ?>" data-type="fdl" aria-pressed="<?php echo $defaultType === 'fdl' ? 'true' : 'false'; ?>">FDL</button>
