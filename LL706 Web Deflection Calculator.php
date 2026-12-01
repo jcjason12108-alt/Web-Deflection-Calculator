@@ -3,7 +3,7 @@
  * Plugin Name: LL706 Web Deflection Calculator
  * Plugin URI: https://github.com/jcjason12108-alt/Web-Deflection-Calculator/
  * Description: Adds EVO and FDL web deflection shim calculators via shortcode.
- * Version: 0.2.2
+ * Version: 0.2.3
  * Author: Jason Cox
  * Requires at least: 6.0
  * Tested up to: 7.0
@@ -43,7 +43,7 @@ if (!empty($ll706_github_token)) {
 
 if (!class_exists('LL706_Web_Deflection_Calculator', false)) {
 final class LL706_Web_Deflection_Calculator {
-    private const VERSION = '0.2.2';
+    private const VERSION = '0.2.3';
 
     public function __construct() {
         add_shortcode('web_deflection_calculator', [$this, 'render_shortcode']);
@@ -503,7 +503,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="B" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="B" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -513,7 +513,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="C" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="C" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -523,7 +523,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="D" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="D" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -533,7 +533,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="E" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="E" placeholder="0.0000">
                         </div>
                     </div>
                 </div>
@@ -553,7 +553,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="B" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="B" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -563,7 +563,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="C" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="C" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -573,7 +573,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="D" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="D" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -583,7 +583,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="E" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="E" placeholder="0.0000">
                         </div>
                     </div>
                 </div>
@@ -603,7 +603,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="B" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="B" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -613,7 +613,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="C" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="C" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -623,7 +623,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="D" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="D" placeholder="0.0000">
                         </div>
                     </div>
                     <div class="ll706-wd-field">
@@ -633,7 +633,7 @@ JS;
                                 <option value="1">+</option>
                                 <option value="-1">-</option>
                             </select>
-                            <input type="number" step="0.00001" min="0" inputmode="decimal" data-measure="E" placeholder="0.00000">
+                            <input type="number" step="0.0001" min="0" inputmode="decimal" data-measure="E" placeholder="0.0000">
                         </div>
                     </div>
                 </div>
@@ -768,6 +768,15 @@ JS;
                 <div class="ll706-wd-image-modal" hidden>
                     <button type="button" class="ll706-wd-image-close">Close</button>
                     <img data-src="<?php echo esc_url(plugins_url('DialIndicatorSignConvention.png', __FILE__)); ?>" alt="Enlarged dial indicator sign convention reference" width="1112" height="836" decoding="async">
+                </div>
+            </div>
+            <div class="ll706-wd-reference" data-calculator-only>
+                <button type="button" class="ll706-wd-reference-button" aria-label="Enlarge dial indicator tick reading reference">
+                    <img src="<?php echo esc_url(plugins_url('DialIndicatorTickReading.jpg', __FILE__)); ?>" alt="Dial indicator reference showing positive and negative readings in 0.0001 inch ticks" width="1200" height="896" loading="lazy" decoding="async" fetchpriority="low">
+                </button>
+                <div class="ll706-wd-image-modal" hidden>
+                    <button type="button" class="ll706-wd-image-close">Close</button>
+                    <img data-src="<?php echo esc_url(plugins_url('DialIndicatorTickReading.jpg', __FILE__)); ?>" alt="Enlarged dial indicator tick reading reference" width="1200" height="896" decoding="async">
                 </div>
             </div>
             <div class="ll706-wd-reference" data-engine="evo"<?php echo $defaultType !== 'evo' ? ' hidden' : ''; ?>>
